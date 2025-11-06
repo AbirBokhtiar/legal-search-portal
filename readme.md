@@ -26,6 +26,37 @@ Repository layout (relevant):
 
 ---
 
+## If cloning the repository
+# Legal Document Search Portal
+
+Full-stack demo application for searching legal documents, built with:
+- Frontend: React + TypeScript + Vite
+- Backend: FastAPI + Python
+- Modern UI/UX with glass-morphism design
+
+## Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/USERNAME/legal-search-portal.git
+cd legal-search-portal
+
+# Backend setup (requires Python 3.9+)
+cd backend
+python -m venv .venv
+.venv\Scripts\activate  # Windows
+pip install -r requirements.txt
+python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+# Frontend setup (requires Node.js 18+)
+# Open a new terminal
+cd frontend
+npm install
+npm run dev
+```
+
+Visit http://localhost:5173 in your browser.
+
 ## Backend — Setup & Run (Windows)
 
 1. Open a terminal and change to the backend folder:
@@ -142,3 +173,5 @@ Repository layout (relevant):
 
 - Demo project for educational purposes.
 - See `backend/main.py` and `frontend/src` for implementation details.
+
+
