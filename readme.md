@@ -2,6 +2,11 @@
 
 Small demo app that simulates searching legal documents. Backend is a mocked FastAPI service (simulated delay and injected errors). Frontend is a Vite + React app with a modern UI.
 
+Full-stack demo application for searching legal documents, built with:
+- Frontend: React + TypeScript + Vite
+- Backend: FastAPI + Python
+- Modern UI/UX with glass-morphism design
+
 ---
 
 ## Prerequisites
@@ -27,12 +32,6 @@ Repository layout (relevant):
 ---
 
 ## If cloning the repository
-# Legal Document Search Portal
-
-Full-stack demo application for searching legal documents, built with:
-- Frontend: React + TypeScript + Vite
-- Backend: FastAPI + Python
-- Modern UI/UX with glass-morphism design
 
 ## Quick Start
 
